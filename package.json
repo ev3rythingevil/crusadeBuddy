@@ -1,0 +1,16 @@
+{
+  "name": "crusadebuddy",
+  "version": "1.0.0",
+  "description": "A web application for data selection and persistence",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=backend & npm run dev --workspace=frontend",
+    "build": "npm run build --workspaces",
+    "start": "npm start --workspace=backend"
+  },
+  "devDependencies": {}
+}
